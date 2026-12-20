@@ -36,6 +36,11 @@ An end-to-end data analytics project that explores e-commerce customer behaviour
 ## Dashboard
 An interactive Power BI dashboard was developed to present customer engagement, funnel performance, product interactions and activity trends.
 
+## Power BI Dashboard
+
+Click here to view/download the Power BI Dashboard.(https://drive.google.com/drive/folders/1a9NlZog8nnDsKmUwkHW-fSj-BQ-cmq8-?usp=sharing)
+
+
 ## Project Outcome
 Gained practical experience in data cleaning, exploratory analysis, SQL querying, customer behaviour analysis and interactive dashboard development.
 
